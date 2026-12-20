@@ -6,8 +6,8 @@ description = """Rustematica is a native Rust schematic viewer, verifier and bui
 
 ## Features
 
-- **Textured ghost models**: stairs, slabs, doors, fences, walls, glass, panes, carpets, tripwire and other blocks render with their real models and textures through per-sprite render pipelines. Placement opacity applies to every face.
-- **Stable translucency**: deterministic far-to-near ordering, culled shared faces, normal-offset geometry against z-fighting, and depth-tested ghosts that do not show through real blocks.
+- **Textured ghost models**: stairs, slabs, doors, fences, walls, glass, panes, carpets, tripwire and other blocks render with the player's own runtime block models and textures. Placement opacity and status colour apply to every face, including translucent blocks.
+- **Stable translucency**: the engine's terrain-model path depth-tests ghosts so they do not show through real blocks and sorts translucent copies far-to-near.
 - **Automatic world verification** (works even with Compare off): correctly installed blocks are solid green (visible at night), uninstalled blocks are translucent with a thin outline, and wrongly installed blocks (wrong block or wrong state) are solid bright-red cubes.
 - **Placement controls**: rotate, mirror, move, layers, opacity, render styles, comparison modes, Free placement and Crosshair binding.
 - **Easy Place**: right-click or hold right-click a face next to a missing block. Rustematica selects the required hotbar item, or swaps it from the main inventory into the selected slot through the normal menu click path; the block is placed by the player's normal use action. If the item is missing from the inventory, Easy Place stays on and shows a hint.
@@ -21,7 +21,7 @@ Easy Place and schematic overlays can alter gameplay or input on servers. Some s
 ## What it does and does not do
 
 - Client-side only. No network requests, telemetry, external processes or automatic world edits; blocks are placed only through the player's normal client action.
-- Does not bundle Minecraft asset files, textures, models or code. Models and sprites are read from the player's own game at runtime; the source only contains identifier tables naming vanilla block models/sprites.
+- Does not bundle Minecraft asset files, textures, models, code or generated game-data tables. Block-state defaults, blockstate files, models and sprites are read from the player's own game at runtime; the source only contains naming rules for requesting candidate model ids from the host.
 - Schematic capture stores blocks and full block states (stairs facing/half/shape, slab type/waterlogged, glass/panes, carpets, tripwire and more), but does not capture entities or block entities yet.
 - Not affiliated with Mojang, Microsoft or the Horizon project.
 
@@ -47,5 +47,5 @@ version = "1.0.0"
 published = "2026-12-20"
 game = "26.3"
 file = "rustematica-1.0.0.hmod"
-sha256 = "dfb854d6064c3f2e7e1d6c406a70e59a60624a2fd6d2cdd1403c525ef695f9e3"
+sha256 = "dc3bb16d82730ff496356b2b05a7c745da02b0bc23e4b0a3a2fe30b6d803288c"
 changelog = "First release: schematic loading and rendering, working opacity, automatic verification with green/red statuses, Easy Place with hotbar and inventory auto-selection, and .litematic capture/save."
