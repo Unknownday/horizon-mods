@@ -1,7 +1,7 @@
 id = "rustematica"
 kind = "native-mod"
 name = "Rustematica"
-summary = "Native schematic viewer and building assistant for Horizon: Litematica/Sponge ghosts, schemas-folder auto-refresh, verification, Easy Place and .litematic capture."
+summary = "Native Horizon schematic viewer and builder: Litematica/Sponge ghosts, folder auto-refresh, verification, Easy Place and .litematic capture."
 description = """Rustematica is a native Rust schematic viewer, verifier and building assistant for Horizon. It loads **Litematica (`.litematic`)** and **Sponge (`.schem` v2/v3)** schematics from Minecraft Java Edition 1.20 through 26.3 and renders them as textured ghost builds using the player's own block models at runtime.
 
 ## Where to put schematics
