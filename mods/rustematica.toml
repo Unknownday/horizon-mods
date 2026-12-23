@@ -4,6 +4,10 @@ name = "Rustematica"
 summary = "Native schematic viewer and building assistant for Horizon: Litematica/Sponge ghosts, verification, Easy Place and .litematic capture."
 description = """Rustematica is a native Rust schematic viewer, verifier and building assistant for Horizon. It loads **Litematica (`.litematic`)** and **Sponge (`.schem` v2/v3)** schematics from Minecraft Java Edition 1.20 through 26.3 and renders them as textured ghost builds using the player's own block models at runtime.
 
+## Where to put schematics
+
+Put `.litematic` / `.schem` files into **`%APPDATA%\\rustematic\\schemas\\`** (on Windows: `C:\\Users\\<name>\\AppData\\Roaming\\rustematic\\schemas\\`), then open the **Schemas** tab (`O`) and press **Reload** (or run `/rustematica reload`), select the schematic and press **Add placement**. Schematics saved with `/rustematica save-schema <name>` are written to the same folder. On first launch, data from the older `%APPDATA%\\rustematica\\` and `%APPDATA%\\horizon_schematic\\` folders is copied into `%APPDATA%\\rustematic\\` automatically if the new folder does not exist yet.
+
 ## Supported versions
 
 - **Horizon runtime:** Minecraft Java Edition 26.3 (Horizon commit `c666da0ce8ba97d5542e9d321d40f9df10455e29`).
@@ -40,7 +44,7 @@ Easy Place and schematic overlays can alter gameplay or input on servers. Some s
 
 ## Source and licence
 
-MIT. Complete source and releases: https://github.com/Unknownday/rustematica (release tag `v1.0.1`)."""
+MIT. Complete source and releases: https://github.com/Unknownday/rustematica (release tag `v1.0.2`)."""
 authors = ["Unknownday"]
 owners = ["Unknownday"]
 owner_ids = [117934701]
@@ -49,6 +53,14 @@ source = "https://github.com/Unknownday/rustematica"
 icon = "icons/rustematica.png"
 categories = ["utility", "game-mechanics"]
 tags = ["schematic", "litematica", "sponge", "building", "rust", "horizon", "easy-place", "verification"]
+
+[[versions]]
+version = "1.0.2"
+published = "2026-12-23"
+game = "26.3"
+file = "rustematica-1.0.2.hmod"
+sha256 = "43284bae5990f19a16f3913fc1bf1733240e769e732f98ded93f69771b021d42"
+changelog = "Schematic storage folder is now %APPDATA%\\rustematic\\schemas\\ with automatic migration from %APPDATA%\\rustematica\\ and %APPDATA%\\horizon_schematic\\; README, mod description and in-game messages now show the exact schematics folder and reload steps."
 
 [[versions]]
 version = "1.0.1"
