@@ -6,7 +6,7 @@ description = """Rustematica is a native Rust schematic viewer, verifier and bui
 
 ## Where to put schematics
 
-Put `.litematic` / `.schem` files into **`%APPDATA%\\rustematic\\schemas\\`** (on Windows: `C:\\Users\\<name>\\AppData\\Roaming\\rustematic\\schemas\\`), then open the **Schemas** tab (`O`) and press **Reload** (or run `/rustematica reload`), select the schematic and press **Add placement**. Schematics saved with `/rustematica save-schema <name>` are written to the same folder. On first launch, data from the older `%APPDATA%\\rustematica\\` and `%APPDATA%\\horizon_schematic\\` folders is copied into `%APPDATA%\\rustematic\\` automatically if the new folder does not exist yet.
+Put `.litematic` / `.schem` files into **`%APPDATA%\\rustematica\\schemas\\`** (on Windows: `C:\\Users\\<name>\\AppData\\Roaming\\rustematica\\schemas\\`), then open the **Schemas** tab (`O`) and press **Reload** (or run `/rustematica reload`), select the schematic and press **Add placement**. Schematics saved with `/rustematica save-schema <name>` are written to the same folder. On first launch, data from the previous `%APPDATA%\\rustematic\\` (1.0.2) and older `%APPDATA%\\horizon_schematic\\` folders is copied into `%APPDATA%\\rustematica\\` automatically if the new folder does not exist yet.
 
 ## Supported versions
 
@@ -44,7 +44,7 @@ Easy Place and schematic overlays can alter gameplay or input on servers. Some s
 
 ## Source and licence
 
-MIT. Complete source and releases: https://github.com/Unknownday/rustematica (release tag `v1.0.2`)."""
+MIT. Complete source and releases: https://github.com/Unknownday/rustematica (release tag `v1.0.3`)."""
 authors = ["Unknownday"]
 owners = ["Unknownday"]
 owner_ids = [117934701]
@@ -55,12 +55,12 @@ categories = ["utility", "game-mechanics"]
 tags = ["schematic", "litematica", "sponge", "building", "rust", "horizon", "easy-place", "verification"]
 
 [[versions]]
-version = "1.0.2"
+version = "1.0.3"
 published = "2026-12-23"
 game = "26.3"
-file = "rustematica-1.0.2.hmod"
-sha256 = "43284bae5990f19a16f3913fc1bf1733240e769e732f98ded93f69771b021d42"
-changelog = "Schematic storage folder is now %APPDATA%\\rustematic\\schemas\\ with automatic migration from %APPDATA%\\rustematica\\ and %APPDATA%\\horizon_schematic\\; README, mod description and in-game messages now show the exact schematics folder and reload steps."
+file = "rustematica-1.0.3.hmod"
+sha256 = "663879f909c1aa673d4b66de515d946b4b2bb169007b2fb4f4004de1722c322f"
+changelog = "Schematic storage folder restored to %APPDATA%\\rustematica\\schemas\\ with automatic migration from the mistaken %APPDATA%\\rustematic\\ folder (1.0.2) and older %APPDATA%\\horizon_schematic\\; README, mod description and in-game messages point to %APPDATA%\\rustematica\\schemas\\."
 
 [[versions]]
 version = "1.0.1"
