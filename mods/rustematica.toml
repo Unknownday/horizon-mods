@@ -46,7 +46,7 @@ Easy Place and schematic overlays can alter gameplay or input on servers. Some s
 
 ## Source and licence
 
-LGPL-3.0-only (same as Litematica). Complete source and releases: https://github.com/Unknownday/rustematica (release tag `v1.1.0`; port metadata `ported_from = litematica 0.40.1`).'''
+LGPL-3.0-only (same as Litematica). Complete source and releases: https://github.com/Unknownday/rustematica (release tag `v1.1.1`; port metadata `ported_from = litematica 0.40.1`).'''
 authors = ["Unknownday"]
 owners = ["Unknownday"]
 owner_ids = [117934701]
@@ -57,12 +57,12 @@ categories = ["utility", "game-mechanics"]
 tags = ["schematic", "litematica", "sponge", "building", "rust", "horizon", "easy-place", "verification"]
 
 [[versions]]
-version = "1.1.0"
-published = "2026-12-23"
+version = "1.1.1"
+published = "2026-12-24"
 game = "26.4.1"
-file = "rustematica-1.1.0.hmod"
-sha256 = "0a8064c457c4a549b70b859ac230ad1e8fd11a21679f6aa38827e0b02841fc96"
-changelog = "Huge placements (>512 blocks) render as full-detail textured block faces in chunk section meshes (add_section_geometry + block_sprites) — no downsampling or missing blocks, Litematica-style chunk rendering; support for Horizon Launcher 0.2.117 / Minecraft 26.4.1 (Horizon fe2aeab, mixins 4b21053); Import... file dialog and Open folder buttons on the Schemas tab with safe copy into %APPDATA%\\rustematica\\schemas\\; budgeted auto-verify and spatial render index optimizations; documented as a native Rust port of Litematica and licensed under LGPL-3.0-only (same as Litematica)."
+file = "rustematica-1.1.1.hmod"
+sha256 = "991399e2b21c235295ca7d1f63318cc454944305096d7749a48cd0fb08b3510a"
+changelog = "Huge placements (>512 blocks) render as full-detail textured block faces in chunk section meshes (add_section_geometry + block_sprites) — no downsampling or missing blocks, Litematica-style chunk rendering; support for Horizon Launcher 0.2.117 / Minecraft 26.4.1 (Horizon fe2aeab, mixins 4b21053); Import... file dialog and Open folder buttons on the Schemas tab with safe copy into %APPDATA%\\rustematica\\schemas\\; budgeted auto-verify and spatial render index optimizations; documented as a native Rust port of Litematica and licensed under LGPL-3.0-only (same as Litematica). 1.1.1 fixes wall holes around snow layers, slabs, stairs, torches, signs and other partial blocks: face culling now only uses opaque full cubes."
 
 [[versions]]
 version = "1.0.4"
